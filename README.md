@@ -63,7 +63,7 @@ A mistake in a text, a translation or a source comes before anything else: use t
 <!-- about -->
 ## About
 
-Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. It serves whoever remembers one word of a supplication and wants its text and source, since the search needs no vowel marks. Corrections come through a form that asks for the source.
+Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. The collection serves whoever remembers one word of a supplication and wants its text and source, since the search needs no vowel marks. Corrections come through a form that asks for the source.
 
 <div dir="rtl">
 
@@ -73,7 +73,7 @@ Dua Collection is a page of 337 supplications and remembrances from the Quran, t
 
 أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
 
-تصلح لمن يتذكر كلمة من الدعاء ويريد نصه ومصدره، فالبحث فيها لا يحتاج إلى تشكيل، ومن وجد خطأ أرسل الصواب ومصدره في صفحة التصحيح.
+تصلح المجموعة لمن يتذكر كلمة من الدعاء ويريد نصه ومصدره، فالبحث فيها لا يحتاج إلى تشكيل، ومن وجد خطأ أرسل الصواب ومصدره في صفحة التصحيح.
 
 </div>
 <!-- /about -->
