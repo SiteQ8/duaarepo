@@ -1,108 +1,83 @@
+<!-- logo -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
+    <img src="docs/about/logo.svg" height="84" alt="Dua Collection">
+  </picture>
+</p>
+<!-- /logo -->
+
 # مجموعة الأدعية | Dua Collection
 
-<p align="center">
-  <a href="https://siteq8.github.io/duaarepo"><img src="https://img.shields.io/badge/🚀-Live_Demo-10b981?style=flat-square" alt="Live"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Duas-337+-b8943e?style=flat-square" alt="Duas"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Categories-20-0c2e3f?style=flat-square" alt="Categories"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/lang-AR%20%7C%20EN-3b82f6?style=flat-square" alt="Bilingual"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Mobile-First-059669?style=flat-square" alt="Mobile"/></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-gold?style=flat-square" alt="License"/></a>
-</p>
+<p align="center">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
 
-A comprehensive, beautifully designed collection of **337+ authentic Islamic duas** from the **Quran and Sunnah**, organized in **20 categories** with full **Arabic text, English translation, and source citations**.
+<p align="center">«وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ»<br>غافر 40:60</p>
 
-🔗 **Live:** [https://siteq8.github.io/duaarepo](https://siteq8.github.io/duaarepo)
+A page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, with the source under each one: [siteq8.github.io/duaarepo](https://siteq8.github.io/duaarepo/).
 
----
+![The page, with the supplication of the day and the chapters](docs/about/shot-en.webp)
 
-## Dua Sources & Authentication
+## What it does
 
-> **Every dua in this collection includes its source citation. All duas are from authenticated Islamic references.**
+- Shows the supplications in 19 chapters, from prayer, sleep and travel to sickness and Hajj
+- Finds one from a single remembered word, typed with or without vowel marks, in Arabic or English, or from the name of its source
+- Shows one supplication a day, taken from the whole collection
+- Saves the ones you choose in your own browser, and copies or shares any of them with its source
+- Reads in Arabic or English, by day or by night, on a phone or a desk
 
-| Source | Description |
-|--------|-------------|
-| **القرآن الكريم** | Duas directly from the Holy Quran (with surah:ayah) |
-| **صحيح البخاري** | The most authentic Hadith collection |
-| **صحيح مسلم** | Second most authentic Hadith collection |
-| **سنن أبي داود** | Sunan Abu Dawud |
-| **سنن الترمذي** | Jami' at-Tirmidhi |
-| **سنن النسائي** | Sunan an-Nasa'i |
-| **سنن ابن ماجه** | Sunan Ibn Majah |
-| **حصن المسلم** | Fortress of the Muslim by Sa'id al-Qahtani |
+58 of the entries carry an English translation. The 279 taken from Hisn al-Muslim are in Arabic, with the occasion each is said on and the note the book gives it.
 
----
+## Sources
 
-## Features
+| Source | What is taken from it |
+|--------|-----------------------|
+| القرآن الكريم | Supplications in the Quran, with the surah and the verse |
+| صحيح البخاري وصحيح مسلم | Hadith |
+| سنن أبي داود والترمذي والنسائي وابن ماجه | Hadith |
+| حصن المسلم | Remembrances from the Quran and the Sunnah, by Sa'id bin Ali bin Wahf al-Qahtani |
 
-- **337+ Authentic Duas** from Quran & Sunnah with source citations
-- **20 Categories**: Quranic, Morning Adhkar, Evening Adhkar, Daily Life, Protection (Ruqyah), Forgiveness, Praise & Dhikr, Travel, Food & Drink, Sleep, Distress
-- **Bilingual AR/EN**: Full Arabic text + English translation
-- **Daily Dua**: Different dua each day, cycling through the collection
-- **Favorites**: Save & access your favorite duas (localStorage)
-- **Search**: Real-time search across Arabic, English, and sources
-- **Category Filter**: Scrollable pill navigation with counts
-- **Copy & Share**: One-tap copy or Web Share API
-- **Dark Mode**: Toggle with localStorage persistence
-- **Mobile-First**: Optimized for phones, works on all screens
-- **Islamic Geometric Patterns**: Subtle SVG background & header decorations
-- **Zero Dependencies**: Pure HTML/CSS/JS, no build tools
-- **Luxury Design**: Amiri + Noto Naskh Arabic fonts, teal/gold palette
+The text of Hisn al-Muslim comes from the dataset [rn0x/hisn_almuslim_json](https://github.com/rn0x/hisn_almuslim_json).
 
----
+## Run it
 
-## Categories
+The page is plain HTML, CSS and JavaScript with no build step. It loads one typeface, Amiri, from Google Fonts and asks nothing else of the network.
 
-| # | Category | AR | Duas |
-|---|----------|-----|------|
-| 1 | Quranic Duas | أدعية قرآنية | 14 |
-| 2 | Morning Adhkar | أذكار الصباح | 6 |
-| 3 | Evening Adhkar | أذكار المساء | 4 |
-| 4 | Daily Life | أدعية يومية | 4 |
-| 5 | Protection | حماية ورقية | 5 |
-| 6 | Forgiveness | استغفار وتوبة | 4 |
-| 7 | Praise & Dhikr | حمد وثناء | 5 |
-| 8 | Travel | السفر | 3 |
-| 9 | Food & Drink | الطعام | 4 |
-| 10 | Sleep | النوم | 4 |
-| 11 | Distress | الكرب والهم | 5 |
-
----
-
-## Quick Start
-
-### GitHub Pages
-1. Fork → Settings → Pages → `main` branch, `/docs` folder
-2. Live at `https://[username].github.io/duaarepo/`
-
-### Local
 ```bash
 git clone https://github.com/SiteQ8/duaarepo.git
-open duaarepo/docs/index.html
+cd duaarepo
+python3 -m http.server 8000 --directory docs
 ```
 
----
+Then open `http://localhost:8000`.
 
-## Contributing
+```
+docs/index.html   the page, with the 58 translated supplications in DUAS
+docs/hisn.js      the 279 entries of Hisn al-Muslim
+docs/about/       the About page
+```
 
-Contributions welcome, especially:
-- **More duas** with authenticated sources
-- **Additional languages** (Urdu, French, Turkish, Malay, Indonesian)
-- **Accessibility** improvements
-- **Audio** recitation
-- **Tafsir/explanation** for Quranic duas
+## Corrections and additions
 
-**Important:** All submitted duas must include source citations from authenticated Islamic references.
+A mistake in a text, a translation or a source comes before anything else: use the [correction form](https://github.com/SiteQ8/duaarepo/issues/new?template=dua-correction.md) and name the source you checked it against. To add a supplication, see [CONTRIBUTING.md](CONTRIBUTING.md). Each one needs its Arabic text, its source and, if possible, a translation.
 
----
+<!-- about -->
+## About
+
+Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. It serves whoever remembers one word of a supplication and wants its text and source, since the search needs no vowel marks. Corrections come through a form that asks for the source.
+
+<div dir="rtl">
+
+## عن الأداة
+
+مجموعة الأدعية صفحة فيها 337 دعاء وذكرا من القرآن والسنة وحصن المسلم، مرتبة في 19 بابا ومع كل منها مصدره.
+
+أعدها [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
+
+تصلح لمن يتذكر كلمة من الدعاء ويريد نصه ومصدره، فالبحث فيها لا يحتاج إلى تشكيل، ومن وجد خطأ أرسل الصواب ومصدره في صفحة التصحيح.
+
+</div>
+<!-- /about -->
 
 ## License
 
-MIT License, see [LICENSE](LICENSE).
-
----
-
-<p align="center">
-  <sub>بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</sub><br>
-  <sub>Built by <a href="https://github.com/SiteQ8">@SiteQ8</a>, Ali AlEnezi 🇰🇼</sub><br>
-  <sub>"وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ"، غافر 40:60</sub>
-</p>
+The code is under the [MIT License](LICENSE).

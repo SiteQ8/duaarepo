@@ -3,9 +3,9 @@
 ## Adding New Duas
 
 All duas must include:
-1. **Arabic text** — from an authenticated source
-2. **English translation** — accurate and clear
-3. **Source citation** — Quran (surah:ayah), Hadith (collection name), or scholarly reference
+1. **Arabic text**, from an authenticated source
+2. **English translation**, accurate and clear
+3. **Source citation**: the surah and verse, the collection of hadith, or a scholarly reference
 
 Format in the DUAS array:
 ```javascript
@@ -13,7 +13,7 @@ Format in the DUAS array:
 ```
 
 ## Categories
-Use existing category IDs: quran, morning, evening, daily, protection, forgiveness, praise, travel, food, sleep, distress
+Use an existing category ID: quran, morning, evening, prayer, daily, sleep, waking, protection, forgiveness, praise, distress, travel, food, sickness, death, weather, fasting, occasions, hajj, faith
 
 ## Accuracy Standards
 - Quran text must match the Uthmani Mushaf
@@ -21,6 +21,6 @@ Use existing category IDs: quran, morning, evening, daily, protection, forgivene
 - Translations should be clear and faithful to the Arabic meaning
 
 ## Submitting
-1. Fork → branch → edit `docs/index.html` → test → PR
+Fork the repository, edit `docs/index.html` on a branch, open the page to check it, then send a pull request.
 
-Questions? Open a Discussion or email Site@hotmail.com
+Questions: Site@hotmail.com

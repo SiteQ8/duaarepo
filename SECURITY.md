@@ -1,7 +1,7 @@
 # Security Policy
 
 ## Dua Content Accuracy
-If you find any inaccuracy in the Arabic text, English translation, or source citation of any dua, please report it immediately via a GitHub issue or email Site@hotmail.com. Accuracy of Islamic content is our highest priority.
+If you find any inaccuracy in the Arabic text, English translation, or source citation of any dua, please report it through a GitHub issue or to Site@hotmail.com. A mistake in the text comes before any other work.
 
 ## Data Privacy
-All data (favorites, theme preference) is stored in browser localStorage only. No external servers are contacted. No personal data is collected.
+What you save and the theme you choose stay in the local storage of your browser. The page collects nothing about you. It loads its Arabic typeface from Google Fonts.
