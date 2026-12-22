@@ -7,7 +7,7 @@
 </p>
 <!-- /logo -->
 
-# مجموعة الأدعية | Dua Collection
+# Dua Collection
 
 <p align="center">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
 
