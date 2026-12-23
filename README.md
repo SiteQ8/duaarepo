@@ -1,21 +1,18 @@
-<!-- logo -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/about/logo-dark.svg">
-    <img src="docs/about/logo.svg" height="84" alt="Dua Collection">
-  </picture>
-</p>
-<!-- /logo -->
+# <img src="docs/about/mark.svg" width="36" height="36" alt="" align="center"> Dua Collection
 
-# Dua Collection
+<!-- film -->
+![Ten seconds of the Dua Collection: a reader types the word fed, finds two supplications said after food with their translation and their source, and copies the first](docs/about/flow-en.gif)
+
+Supplications from the Quran and Sunnah, each with its source.
+
+**[Open it](https://siteq8.github.io/duaarepo/)** | [How it works](https://siteq8.github.io/duaarepo/about/en/) | [بالعربية](#بالعربية)
+<!-- /film -->
 
 <p align="center">بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
 
 <p align="center">«وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ»<br>غافر 40:60</p>
 
-A page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, with the source under each one: [siteq8.github.io/duaarepo](https://siteq8.github.io/duaarepo/).
-
-![The page, with the supplication of the day and the chapters](docs/about/shot-en.webp)
+A page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, with the source under each one.
 
 ## What it does
 
@@ -40,7 +37,7 @@ The text of Hisn al-Muslim comes from the dataset [rn0x/hisn_almuslim_json](http
 
 ## Run it
 
-The page is plain HTML, CSS and JavaScript with no build step. It loads one typeface, Amiri, from Google Fonts and asks nothing else of the network.
+The page is plain HTML, CSS and JavaScript with no build step. Its typefaces are in `docs/about/fonts`, so it asks nothing of the network.
 
 ```bash
 git clone https://github.com/SiteQ8/duaarepo.git
@@ -61,19 +58,23 @@ docs/about/       the About page
 A mistake in a text, a translation or a source comes before anything else: use the [correction form](https://github.com/SiteQ8/duaarepo/issues/new?template=dua-correction.md) and name the source you checked it against. To add a supplication, see [CONTRIBUTING.md](CONTRIBUTING.md). Each one needs its Arabic text, its source and, if possible, a translation.
 
 <!-- about -->
-## About
-
-Dua Collection is a page of 337 supplications and remembrances from the Quran, the Sunnah and Hisn al-Muslim, arranged in 19 chapters with the source under each one. It is by [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. The collection serves whoever remembers one word of a supplication and wants its text and source, since the search needs no vowel marks. Corrections come through a form that asks for the source.
+The Dua Collection is the work of [Ali AlEnezi](https://3li.info), a senior security architect in Kuwait. [My other tools](https://github.3li.info/)
 
 <div dir="rtl">
 
-## عن الأداة
+## بالعربية
 
-مجموعة الأدعية صفحة فيها 337 دعاء وذكرا من القرآن والسنة وحصن المسلم، مرتبة في 19 بابا ومع كل منها مصدره.
+<!-- film-ar -->
+![عشر ثوان من مجموعة الأدعية: يكتب القارئ كلمة المطر بلا تشكيل فيظهر الدعاء إذا نزل المطر والذكر بعد نزوله ومع كل منهما مصدره، ثم ينسخ أولهما](docs/about/flow.gif)
 
-الأداة من إعداد [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت.
+أدعية من القرآن والسنة ومع كل دعاء مصدره.
 
-تصلح المجموعة لمن يتذكر كلمة من الدعاء ويريد نصه ومصدره، فالبحث فيها لا يحتاج إلى تشكيل، ومن وجد خطأ أرسل الصواب ومصدره في صفحة التصحيح.
+**[افتحها](https://siteq8.github.io/duaarepo/)** | [شرحها](https://siteq8.github.io/duaarepo/about/)
+<!-- /film-ar -->
+
+في المجموعة 337 دعاء وذكرا من القرآن والسنة وحصن المسلم في 19 بابا، ومع كل منها مصدره، فإذا تذكرت كلمة من دعاء أو المناسبة التي يقال فيها فاكتبها بلا تشكيل لتجد نصه كاملا، ومن وجد خطأ في نص أو مصدر فليرسل الصواب والكتاب الذي راجعه فيه من [صفحة التصحيح](https://github.com/SiteQ8/duaarepo/issues/new?template=dua-correction.md).
+
+المجموعة من عمل [علي العنزي](https://3li.info)، وهو مهندس وقيادي في أمن المعلومات في الكويت، و[هذه بقية أدواتي](https://github.3li.info/ar/).
 
 </div>
 <!-- /about -->
