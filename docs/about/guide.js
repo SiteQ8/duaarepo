@@ -114,8 +114,10 @@
       var want = r.top + scrollY - Math.max(roof + 24, (room - r.height) / 2);
       var to = Math.min(Math.max(0, want), Math.max(0, root.scrollHeight - innerHeight));
       var top = r.top + scrollY - to;
+      // a part that is pinned to the screen, like a bar of tabs at its foot, does not move with the page: the card makes room for it
+      for (var n = part; n && n !== doc.body; n = n.parentElement) if (getComputedStyle(n).position === 'fixed') { to = scrollY; top = r.top; }
       card.classList.toggle('up', top + Math.min(r.height, 160) > room && top > tall);
-      scrollTo({ top: to, behavior: still ? 'auto' : 'smooth' });
+      scrollTo({ top: to, behavior: still || Math.abs(to - scrollY) > innerHeight * 3 ? 'auto' : 'smooth' });      // a long way is jumped, not scrolled
       next.focus({ preventScroll: true });
     }
 
